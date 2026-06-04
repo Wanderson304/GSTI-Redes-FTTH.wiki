@@ -9,11 +9,15 @@
 
 [[Obs. Foco no modelo Huawei MA5800]]
 
-
+???? <br>
+???? <br> 
 
 **ZTE**
 
 [[Obs. Foco no modelo ZTE C600]]
+
+???? <br>
+???? <br>
 
 
 
