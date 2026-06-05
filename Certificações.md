@@ -3,7 +3,7 @@
 01 - [Certificação de Redes FTTH](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
 02 - [MINICURSO OTDR - Certificação TIER 1 e TIER 2](https://www.youtube.com/watch?v=olMJP2tDCWU) <br>
 
-**Certificações para profissionais**
+**Certificações Furukawa para profissionais**
 
 01 - [Fibra Óptica](https://www.softsell.com.br/certificacao-fibras-opticas/) <br>
 02 - [FCP Fibra Óptica | Módulo Medição em Redes Ópticas](https://www.softsell.com.br/portfolio/fcp-fibra-optica-modulo-medicao-em-redes-opticas-2/) <br>
