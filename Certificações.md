@@ -5,9 +5,10 @@
 
 **Certificações para profissionais**
 
-01 - [FOI (Fiber Optics Installer)](https://www.etai.org/fiber_cabling.html) - veja se a escola [Entelco](https://www.entelco.com.br/) fornece <br>
-02 - [Fibra Óptica](https://www.softsell.com.br/certificacao-fibras-opticas/) <br>
+01 - [Fibra Óptica](https://www.softsell.com.br/certificacao-fibras-opticas/) <br>
+02 - [FCP Fibra Óptica | Módulo Medição em Redes Ópticas](https://www.softsell.com.br/portfolio/fcp-fibra-optica-modulo-medicao-em-redes-opticas-2/) <br>
 03 - [FCP Fibra Óptica | Módulo Emendas Ópticas](https://www.softsell.com.br/portfolio/fcp-fibra-optica-modulo-emendas-opticas/) <br>
-04 - [FTTx Conceitos e Projetos EAD](https://www.softsell.com.br/portfolio/fttx-conceitos-e-projetos-ead/) <br>
-06 - [FCP Fibra Óptica | Módulo Medição em Redes Ópticas](https://www.softsell.com.br/portfolio/fcp-fibra-optica-modulo-medicao-em-redes-opticas-2/) <br>
-07 - [FCP Professional](https://www.softsell.com.br/portfolio/fcp-professional-furukawa/) <br>
+
+04 - [FCP Fibra Óptica | Módulo Redes Externas](https://www.softsell.com.br/portfolio/fcp-fibra-optica-modulo-redes-externas/) <br>
+05 - [FTTx Conceitos e Projetos EAD](https://www.softsell.com.br/portfolio/fttx-conceitos-e-projetos-ead/) <br>
+06 - [FCP Professional](https://www.softsell.com.br/portfolio/fcp-professional-furukawa/) <br>
