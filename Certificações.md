@@ -8,3 +8,4 @@
 01 - [FOI (Fiber Optics Installer)](https://www.etai.org/fiber_cabling.html) - veja na escola [Entelco](https://www.entelco.com.br/) <br>
 02 - [Fibra Óptica](https://www.softsell.com.br/certificacao-fibras-opticas/) <br>
 02 - [FCP Professional](https://www.softsell.com.br/portfolio/fcp-professional-furukawa/) <br>
+03 - [FTTx Conceitos e Projetos EAD](https://www.softsell.com.br/portfolio/fttx-conceitos-e-projetos-ead/) <br>
