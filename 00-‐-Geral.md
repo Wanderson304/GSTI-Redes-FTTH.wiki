@@ -2,4 +2,5 @@
 
 Obs. Detalhes de infra do GPON, CTO e ETC...
 
-[Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) - [[BASE]] <br>
+01 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) - [[BASE]] <br>
+02 - [Entendendo as redes PON: EPON, GPON e XG-PON - Aula 04 [Treinamento fibra óptica]](https://www.youtube.com/watch?v=Xwb_76DnhEA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=3) <br>
