@@ -5,4 +5,4 @@ Obs. Detalhes de infra do GPON, CTO e ETC...
 01 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) - [[BASE]] <br>
 02 - [Entendendo as redes PON: EPON, GPON e XG-PON - Aula 04 [Treinamento fibra óptica]](https://www.youtube.com/watch?v=Xwb_76DnhEA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=3) <br>
 03 - [O que é FTTx? e seus tipos](https://www.viavisolutions.com/pt-br/o-que-e-fttx) <br>
-04 - [Desvendando as arquiteturas FTTx (FTTC, FTTN e FTTH)](https://www.youtube.com/watch?v=Z0uQy9WMqBc&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=6) <br>
+04 - [Desvendando as arquiteturas FTTx (FTTC, FTTN e FTTH)](https://www.youtube.com/watch?v=Z0uQy9WMqBc&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=6) - [[BASE]] <br>
