@@ -5,6 +5,7 @@
 
 **Certificações Furukawa para profissionais**
 
+[Localizar escolas credenciadas](https://academy.latam.lightera.com/treinamentos-na-sua-regiao/) <br>
 [Tellnet](https://tellnet.com.br/treinamento/) <br>
 [Fontoura Education](https://furukawa.fontouraeducation.com.br/#certificacoes) <br>
 
