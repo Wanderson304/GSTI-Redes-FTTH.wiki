@@ -1,3 +1,4 @@
 **Formação Avançada**
 
-01 - [FORMAÇÃO PROJETOS FTTH 3.0](https://fiberschool.com.br/projetos-ftth) <br>
+01 - [FORMAÇÃO Projetos GPON & FTTx Balanceados](https://www.entelco.com.br/projetos-gpon-fttx) <br>
+02 - [FORMAÇÃO PROJETOS FTTH 3.0](https://fiberschool.com.br/projetos-ftth) <br>
