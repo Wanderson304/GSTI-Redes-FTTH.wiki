@@ -1,3 +1,7 @@
+**Certificações Analista**
+
+????
+
 **Certificações Furukawa para profissionais**
 
 [Localizar escolas credenciadas](https://academy.latam.lightera.com/treinamentos-na-sua-regiao/) <br>
