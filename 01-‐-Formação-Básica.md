@@ -1,5 +1,6 @@
 **Formação Básica**
 
+Associado a [GSTI-Resdes](https://github.com/Wanderson304/GSTI-Redes/wiki/1.0-Forma%C3%A7%C3%A3o) <br>
 Associado a [Gestao de Provedor de Internet](https://github.com/Wanderson304/GST-Gestao-de-Provedor-de-Internet/wiki/1-Forma%C3%A7%C3%A3o) <br>
 Associado a [Mikrotik Redes - Provedor Infraestrutura](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Provedor-%E2%80%90-Estrutura) <br>
 Associado a [Mikrotik-Redes](https://github.com/Wanderson304/Mikrotik-Redes/wiki/1-Forma%C3%A7%C3%A3o) <br>
