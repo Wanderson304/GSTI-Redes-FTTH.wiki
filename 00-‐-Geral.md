@@ -10,3 +10,4 @@ Obs. Detalhes de infra do GPON, CTO e ETC...
 06 - [Entendendo a diferença entre dBm e dB](https://www.youtube.com/watch?v=RDic-wnlOZo&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=7) - [[BASE]] <br>
 07 - [Comprimento de onda/distancia entre fibras](https://www.youtube.com/watch?v=rLTQzIYqvPM&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=8) - [[BASE]] <br>
 08 - [Tipos de Spliter e perdas de dB](https://www.youtube.com/watch?v=BHwNexdCoGA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=9) <br>
+09 - [Certificação de Redes FTTH - dBm e DB, testes de rede](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
