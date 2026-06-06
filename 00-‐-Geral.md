@@ -11,3 +11,4 @@ Obs. Detalhes de infra do GPON, CTO e ETC...
 07 - [Comprimento de onda/distancia entre fibras](https://www.youtube.com/watch?v=rLTQzIYqvPM&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=8) - [[BASE]] <br>
 08 - [Tipos de Spliter e perdas de dB](https://www.youtube.com/watch?v=BHwNexdCoGA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=9) <br>
 09 - [Certificação de Redes FTTH - dBm e DB, testes de rede](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
+10 - [Calculo de potência de rede Optica](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Performance-e-Tuning) <br>
