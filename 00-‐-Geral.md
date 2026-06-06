@@ -9,4 +9,4 @@ Obs. Detalhes de infra do GPON, CTO e ETC...
 05 - [Como funciona o GBIC/Velociadade/sinal/dBm na rede de Fibra Óptica](https://www.youtube.com/watch?v=BcHzH3nIr1o&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=6) - [[BASE]] <br>
 06 - [Entendendo a diferença entre dBm e dB](https://www.youtube.com/watch?v=RDic-wnlOZo&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=7) - [[BASE]] <br>
 07 - [Comprimento de onda/distancia entre fibras](https://www.youtube.com/watch?v=rLTQzIYqvPM&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=8) - [[BASE]] <br>
-08 - [Tipos de Spliter](https://www.youtube.com/watch?v=BHwNexdCoGA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=9) <br>
+08 - [Tipos de Spliter e perdas de dB](https://www.youtube.com/watch?v=BHwNexdCoGA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=9) <br>
