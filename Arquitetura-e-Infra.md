@@ -2,3 +2,4 @@
 
 01 - [Tudo sobre fibra óptica em prédios](https://www.youtube.com/watch?v=g_b4S_zXJ4Q) <br>
 02 - [Desmistificando uma rede desbalanceada de Fibra Óptica FTTh](https://www.youtube.com/watch?v=JY4AYdW0xXo) <br>
+03 - [Calculo de potência de rede Optica](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Performance-e-Tuning) <br>
