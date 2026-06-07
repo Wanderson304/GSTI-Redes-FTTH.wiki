@@ -15,6 +15,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 1.3 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) - OK <br>
 1.3 - [Treinamento Fibra Óptica](https://www.youtube.com/playlist?list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx) - [[BASE]] - OK <br>
 1.4 - [Certificação de Redes FTTH](https://www.youtube.com/watch?v=u_1CzJtKEPE) - 55:00 <br>
+1.4 - [Montagem da rede FTTh](https://www.youtube.com/playlist?list=PLrIpHfauxTHvqxnCCbwIIkg68BJX6bigt) - [[BASE]] - OK <br>
 1.5 - [[MINICURSO] OTDR - Certificação TIER 1 e TIER 2](https://www.youtube.com/watch?v=olMJP2tDCWU) <br>
 1.6 - [Curso Fibra Óptica](https://www.udemy.com/course/curso-de-fibra-optica-e-redes-fttx-ftth-e-pon/?couponCode=PMNVD2025&utm_campaign=MX_FF-CONV_BR_Search-NB_Keyword_Beta_la.PT_Google&utm_source=google&utm_medium=paid-search&portfolio=Brazil&utm_audience=mx&utm_tactic=nb&utm_term=_._ag_167453266000_._ad_765678770774_._kw_curso+de+redes&utm_content=g&funnel=Conversion&test=&gad_source=1&gad_campaignid=21485318567&gbraid=0AAAAADROdO1VcSana9fg3O7UETeQZV2fM&gclid=Cj0KCQjwof_QBhCgARIsADaMzOehQ7nThhnrWfhzYQMxb1NfZkpftZLAkmUdv3FtyVOelckBkqjjEiAaAsu-EALw_wcB) <br>
 
