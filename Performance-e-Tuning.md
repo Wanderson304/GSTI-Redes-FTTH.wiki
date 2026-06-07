@@ -19,5 +19,6 @@ Associado a [OTDR](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/OTDR) <b
 [Calculadora de cauculo de potência](https://www.sysx.com.br/calculadora.html) <br>
 [Como calcular o sinal de uma rede de Fibra Óptica FTTH](https://www.youtube.com/watch?v=wmBdZpEF8GY) <br>
 [Dominando o Cálculo de Potência em Redes FTTH](https://www.youtube.com/watch?v=PwPsBC2w1Js) <br>
+[Descomplicando o Sinal de Retorno com Eng Alan Araújo - Fibra Óptica](https://www.youtube.com/watch?v=zt5QtPTHnCY&list=PLrIpHfauxTHu_Rh1dQHkQ2sg7VyXiuxEA&index=2) <br>
 
 
