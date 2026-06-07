@@ -8,4 +8,4 @@
 **Manutenção**
 
 [Como funciona o OTDR? EXPLICAÇÃO COMPLETA E DETALHADA](https://www.youtube.com/watch?v=z6sHbws8Cwc) <br>
-[Como fazer sangria em cabo óptico. [COMPLETO](https://www.youtube.com/watch?v=z2dTvEWwpd8&list=PLrIpHfauxTHvqxnCCbwIIkg68BJX6bigt&index=2) <br>
+[Como fazer sangria em cabo óptico. [COMPLETO]](https://www.youtube.com/watch?v=z2dTvEWwpd8&list=PLrIpHfauxTHvqxnCCbwIIkg68BJX6bigt&index=2) <br>
