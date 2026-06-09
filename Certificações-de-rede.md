@@ -1,5 +1,6 @@
 **Certificações de redes**
 
+Associado a [Performance e Tuning](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Performance-e-Tuning) <br>
 Associado a [GSTI-Redes-FTTH/Normas](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Normas) <br>
 Associado a [OTDR](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/OTDR) <br>
 
