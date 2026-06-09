@@ -1,6 +1,6 @@
 **Performance e Tuning**
 
-Associado a [Certificação](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Certifica%C3%A7%C3%B5es-de-rede) <br>
+Associado a [Certificação de Rede](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Certifica%C3%A7%C3%B5es-de-rede) <br>
 Associado a [OTDR](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/OTDR) <br>
 
 01 - [Tipos de Spliter e perdas de dB](https://www.youtube.com/watch?v=BHwNexdCoGA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=9) <br>
