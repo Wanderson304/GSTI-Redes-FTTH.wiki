@@ -6,7 +6,7 @@ Obs. Detalhes de infra do GPON, CTO e ETC...
 02 - [Entendendo as redes PON: EPON, GPON e XG-PON - Aula 04 [Treinamento fibra óptica]](https://www.youtube.com/watch?v=Xwb_76DnhEA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=3) <br>
 02 - [Rede XGSPON GPON EPON - Minicurso com Eng Alan Araújo](https://www.youtube.com/watch?v=NtDyLv0CCP8&list=PLrIpHfauxTHu_Rh1dQHkQ2sg7VyXiuxEA&index=5) <br>
 03 - [O que é FTTx? e seus tipos](https://www.viavisolutions.com/pt-br/o-que-e-fttx) <br>
-04 - [Montagem da rede FTTh](https://www.youtube.com/playlist?list=PLrIpHfauxTHvqxnCCbwIIkg68BJX6bigt) - [[BASE]] - Aula 02 - ... <br>
+04 - [Montagem da rede FTTh](https://www.youtube.com/playlist?list=PLrIpHfauxTHvqxnCCbwIIkg68BJX6bigt) - [[BAASE]] <br>
 04 - [Desvendando as arquiteturas FTTx (FTTC, FTTN e FTTH)](https://www.youtube.com/watch?v=Z0uQy9WMqBc&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=6) - [[BASE]] <br>
 05 - [Como funciona o GBIC/Velociadade/sinal/dBm na rede de Fibra Óptica](https://www.youtube.com/watch?v=BcHzH3nIr1o&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=6) - [[BASE]] <br>
 06 - [Entendendo a diferença entre dBm e dB](https://www.youtube.com/watch?v=RDic-wnlOZo&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=7) - [[BASE]] <br>
