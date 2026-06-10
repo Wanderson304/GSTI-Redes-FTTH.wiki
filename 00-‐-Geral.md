@@ -1,6 +1,6 @@
 **Geral**
 
-Obs. Detalhes de infra do GPON, CTO e ETC...
+Obs. Detalhes de infra do GPON, DIO, CTO e ETC...
 
 00 - [ElemEtos de uma rede de fibra Optca](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392282#overview) - [[BASE]] <br>
 01 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) - [[BASE]] <br>
@@ -15,6 +15,16 @@ Obs. Detalhes de infra do GPON, CTO e ETC...
 08 - [Tipos de Spliter e perdas de dB](https://www.youtube.com/watch?v=BHwNexdCoGA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=9) <br>
 09 - [Certificação de Redes FTTH - dBm e DB, testes de rede](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
 10 - [Calculo de potência de rede Optica](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Performance-e-Tuning) <br>
+
+**GPON**
+
+????  <BR>
+????  <BR>
+
+**DIO**
+
+????  <BR>
+????  <BR>
 
 **CTO**
 
