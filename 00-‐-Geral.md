@@ -26,6 +26,11 @@ Obs. Detalhes de infra do GPON, DIO, CTO e ETC...
 ????  <BR>
 ????  <BR>
 
+**CAIXA DE EMENDA**
+
+????  <BR>
+????  <BR>
+
 **CTO**
 
 01 - [Como montar uma CTO](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392332#overview) <br>
