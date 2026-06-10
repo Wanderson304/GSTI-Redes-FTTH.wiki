@@ -8,4 +8,4 @@
 
 **Arquitetura**
 
-????
+[Modelo de arquitetura de redes FTTH](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392354#overview) - [[BASE]] <br>
