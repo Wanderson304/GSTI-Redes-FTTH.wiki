@@ -2,6 +2,7 @@
 
 Obs. Detalhes de infra do GPON, CTO e ETC...
 
+00 - [ElemEtos de uma rede de fibra Optca](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392282#overview) - [[BASE]] <br>
 01 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) - [[BASE]] <br>
 02 - [Entendendo as redes PON: EPON, GPON e XG-PON - Aula 04 [Treinamento fibra óptica]](https://www.youtube.com/watch?v=Xwb_76DnhEA&list=PLruxV6Ot1BiTNWUyznPGZrhw_kZ9JQVQx&index=3) <br>
 02 - [Rede XGSPON GPON EPON - Minicurso com Eng Alan Araújo](https://www.youtube.com/watch?v=NtDyLv0CCP8&list=PLrIpHfauxTHu_Rh1dQHkQ2sg7VyXiuxEA&index=5) <br>
