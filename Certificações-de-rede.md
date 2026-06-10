@@ -19,3 +19,5 @@ _**Certificação TIER 2**_
 ???? <br>
 
 
+<img width="1317" height="669" alt="image" src="https://github.com/user-attachments/assets/d9697307-4dca-482c-9678-a1b0ff2714d8" /> <br>
+Tabela de perda. Fonte: [Alan Arauji](https://www.youtube.com/watch?v=olMJP2tDCWU) <br>
