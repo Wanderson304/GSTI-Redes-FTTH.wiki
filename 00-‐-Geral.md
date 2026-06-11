@@ -33,8 +33,10 @@ Obs. Detalhes de infra do GPON, DIO, CEO, CTO e ETC...
 
 **CTO**
 
-01 - [Como montar uma CTO](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392332#overview) <br>
-???? <br>
+01 - [COMO MONTAR UMA CTO (CAIXA DE ATENDIMENTO ÓPTICO) PASSO A PASSO!](https://www.youtube.com/watch?v=vM6ky_p6tOU) <br>
+02 - [COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA ! Parte 1](https://www.youtube.com/watch?v=oByjPzhenos&t=65s) <br>
+03 - [COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA! Parte 2](https://www.youtube.com/watch?v=-Y-XYmE8A0E&t=20s) <br>
+04 - [Como montar uma CTO](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392332#overview) <br>
 
 **Splitter**
 
