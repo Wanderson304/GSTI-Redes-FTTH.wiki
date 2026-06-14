@@ -24,4 +24,5 @@ Associado a [OTDR](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/OTDR) <b
 [Rede ponto a ponto - Cálculo de Sinal - Minicurso com Eng Alan Araújo](https://www.youtube.com/watch?v=y20VZpvtnw8&list=PLrIpHfauxTHu_Rh1dQHkQ2sg7VyXiuxEA&index=7) <br>
 [Realizando calculo de potencia](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392390#overview) <br>
 
-
+<img width="1019" height="469" alt="image" src="https://github.com/user-attachments/assets/ff427c8d-31d2-42a6-b91b-8123ec3cfe6b" />
+Perda de potencia nos Splitters. Fonte - Udemy <br>
