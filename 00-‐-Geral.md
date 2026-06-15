@@ -60,5 +60,6 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 
 **Drop**
 
-[Como esticar o Drop](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392768#overview) <br>
+[Como esticar o Drop - Forma 1](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392768#overview) <br>
+[Como esticar o Drop - Forma 2](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392774#overview) <br>
 
