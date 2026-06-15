@@ -53,5 +53,9 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 ???? <br>
 ???? <br>
 
+**Conector**
+
+[Como preparar um conector - Tipo 1](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392740#overview) <br>
+[Como preparar um conector - Tipo 2](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392742#overview) <br>
 
 
