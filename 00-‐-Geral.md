@@ -33,8 +33,10 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 
 **CEO - CAIXA DE EMENDA**
 
-????  <BR>
-????  <BR>
+[Como montar um caixa de emenda óptica do zero parte 1](https://www.youtube.com/watch?v=sh895poygAU)  <BR>
+[Como montar uma caixa de emenda do zero parte 2](https://www.youtube.com/watch?v=OfnMTcjziiw)  <BR>
+[]()  <BR>
+[]()  <BR>
 
 **CTO**
 
