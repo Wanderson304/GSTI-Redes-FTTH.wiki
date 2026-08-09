@@ -16,6 +16,7 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 09 - [Certificação de Redes FTTH - dBm e DB, testes de rede](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
 10 - [Calculo de potência de rede Optica](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Performance-e-Tuning) <br>
 11 - [Link de fibra óptica ponto a ponto em detalhes](https://www.youtube.com/watch?v=ANGE1Ci27rM) - [[USO DO KIT DE FIBRA - BASE]] <br>
+12 - [Fibra Monomodo e Multimodo. Explicação detalhada](https://www.youtube.com/watch?v=l7jDuGVi3Q8&t=34s) <br>
 
 **GPON**
 
