@@ -61,6 +61,7 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 
 **Conector**
 
+[DIFERENÇA CONECTOR APC x UPC - Conectores de Fibras Ópticas](https://www.youtube.com/watch?v=52soBEfnYuk) <br>
 [Entenda as diferenças entre o conector UPC (Azul) ou APC (Verde) - Fibra óptica](https://www.youtube.com/watch?v=kcDT-4J5YNw) <br>
 [Como preparar um conector - Tipo 1](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392740#overview) <br>
 [Como preparar um conector - Tipo 2](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392742#overview) <br>
