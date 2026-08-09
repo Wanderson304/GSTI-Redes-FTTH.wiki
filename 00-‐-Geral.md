@@ -48,6 +48,7 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 02 - [COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA ! Parte 1](https://www.youtube.com/watch?v=oByjPzhenos&t=65s) <br>
 03 - [COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA! Parte 2](https://www.youtube.com/watch?v=-Y-XYmE8A0E&t=20s) <br>
 04 - [Como montar uma CTO](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392332#overview) <br>
+05 - [Como é feita a ligação da fibra óptica na caixinha de distribuição](https://www.youtube.com/watch?v=OxofAF6uayg) <br>
 
 **Splitter**
 
