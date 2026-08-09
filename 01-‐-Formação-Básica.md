@@ -18,6 +18,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 1.4 - [Montagem da rede FTTh](https://www.youtube.com/playlist?list=PLrIpHfauxTHvqxnCCbwIIkg68BJX6bigt) - [[BASE]] - OK <br>
 1.5 - [[MINICURSO] OTDR - Certificação TIER 1 e TIER 2](https://www.youtube.com/watch?v=olMJP2tDCWU) - OK <br>
 1.6 - [Be Telecom: Do Zero ao Avançado em Fibra Óptica, FTTH e PON](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/?couponCode=2021PM25) - [[BASE]] - ... <br>
+1.7 - [Fibra Ótica na Prática](https://www.youtube.com/watch?v=BPN92lWtu0I) <br>
 
 2 - [MEU 1º PROJETO DE FIBRA - 5 Dicas essenciais que todo Projetista de Redes Ópticas Deveria Saber!](https://www.youtube.com/watch?v=hAVY8iTIcPo) <br>
 3 - [Soluções para Provedores - REDE Fibra Óptica, Gpon , Epon (Intelbras)](https://www.youtube.com/watch?v=jrva1qKQcwM) <br>
