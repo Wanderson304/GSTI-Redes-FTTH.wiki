@@ -51,10 +51,13 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 
 **Splitter**
 
-???? <br>
-???? <br>
+[https://www.youtube.com/watch?v=52soBEfnYuk](https://www.youtube.com/watch?v=-xdVOgu_4U8) <br>
+[Splitters ópticos](https://www.youtube.com/watch?v=lldaNL5x6eg) <br>
+[CTO no Drop splitter 1x16](https://www.youtube.com/shorts/hy8wv-fj5F8) <br>
+[8 way plc splitter din box ](https://www.youtube.com/shorts/hoWTzzwzQmU) <br>
+[CÁLCULO DE POTÊNCIA DE SPLITTER BALACEADO SIMPLIFICADO](https://www.youtube.com/watch?v=GbWBmD3t9Uo) <br>
 
-**ONU**
+**ONU / Roteador**
 
 ???? <br>
 ???? <br>
