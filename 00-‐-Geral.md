@@ -61,6 +61,7 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 [Entenda as diferenças entre o conector UPC (Azul) ou APC (Verde) - Fibra óptica](https://www.youtube.com/watch?v=kcDT-4J5YNw) <br>
 [Como preparar um conector - Tipo 1](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392740#overview) <br>
 [Como preparar um conector - Tipo 2](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392742#overview) <br>
+[Como montar conector de fibra optica SC](https://www.youtube.com/watch?v=gfiWlDG_8XU) - Para CFTV <br>
 
 [Como fazer um conector de Fibra - Como montar um fast conector + Curiosidades](https://www.youtube.com/watch?v=AZySyFVMzb0) <br>
 [Como montar um conector de fibra óptica - SC APC (Verde)](https://www.youtube.com/watch?v=j_kQZ4oqxqo) <br>
