@@ -14,4 +14,4 @@ Módulos SFP's (Gbics)
 
 **Anotações**
 
-- Opção de compra de conversor: Conversores Mídia Netlink [VEJA AQUI](https://www.mercadolivre.com.br/p/MLB2081662931?matt_tool=38524122&pdp_filters=item_id:MLB1939175002&ua=xJot_Mol4749u-SupI7qev2V_aagkZuFwbIpot3cfXHqb98#origin=share&sid=share&wid=MLB1939175002&action=copy) <br>
+- Opção de compra de conversor: Conversores Mídia Netlink - [VEJA AQUI](https://www.mercadolivre.com.br/p/MLB2081662931?matt_tool=38524122&pdp_filters=item_id:MLB1939175002&ua=xJot_Mol4749u-SupI7qev2V_aagkZuFwbIpot3cfXHqb98#origin=share&sid=share&wid=MLB1939175002&action=copy) <br>
