@@ -6,6 +6,7 @@ Associado a [SGI-CFTV/Fibra](https://github.com/Wanderson304/SGI-CFTV/wiki/Fibra
 [Link de fibra óptica ponto a ponto em detalhes](https://www.youtube.com/watch?v=ANGE1Ci27rM&t=175s) - [[BASE]] <br>
 [Converter Ethernet para fibra usando uma fibra óptica](https://www.youtube.com/watch?v=U1634KJKGhg) <br>
 [Conversor de Mídia Fibra Ótica](https://www.youtube.com/watch?v=hnWbaGU8ask) <br>
+[COMO FAZER PONTO A PONTO DE FIBRA ÓPTICA USANDO CONVERSOR DE MIDIA](https://www.youtube.com/watch?v=2E9qiOxziEQ) <br>
 
 Módulos SFP's (Gbics)
 
