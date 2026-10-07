@@ -66,6 +66,7 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 **Conector**
 
 [Como fazer conector de Fibra óptica](https://www.youtube.com/watch?v=p888TtfmEWg) - [[BASE]] <br>
+[COMO FAZER O CONECTOR DE FIBRA ÓPTICA SC/APC T CLICK](https://www.youtube.com/watch?v=Vwv915xA284) - [[BASE]] <br>
 [Fazer conector padrão - passos corretos](https://www.instagram.com/reel/DcPUpByhSG3/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
 [DIFERENÇA CONECTOR APC x UPC - Conectores de Fibras Ópticas](https://www.youtube.com/watch?v=52soBEfnYuk) <br>
 [Entenda as diferenças entre o conector UPC (Azul) ou APC (Verde) - Fibra óptica](https://www.youtube.com/watch?v=kcDT-4J5YNw) <br>
