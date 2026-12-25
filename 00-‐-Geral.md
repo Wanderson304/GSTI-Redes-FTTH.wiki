@@ -19,6 +19,7 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 10 - [Calculo de potência de rede Optica](https://github.com/Wanderson304/GSTI-Redes-FTTH/wiki/Performance-e-Tuning) <br>
 11 - [Link de fibra óptica ponto a ponto em detalhes](https://www.youtube.com/watch?v=ANGE1Ci27rM) - [[USO DO KIT DE FIBRA - BASE]] <br>
 12 - [Fibra Monomodo e Multimodo. Explicação detalhada](https://www.youtube.com/watch?v=l7jDuGVi3Q8&t=34s) <br>
+13 - [Tudo O Que Você Precisa Saber Sobre Fibra Óptica](https://www.youtube.com/watch?v=f34u4ivZK8k) - [[BASE]] <br>
 
 **GPON**
 
@@ -77,6 +78,7 @@ Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 
 [Como fazer um conector de Fibra - Como montar um fast conector + Curiosidades](https://www.youtube.com/watch?v=AZySyFVMzb0) <br>
 [Como montar um conector de fibra óptica - SC APC (Verde)](https://www.youtube.com/watch?v=j_kQZ4oqxqo) <br>
+[Tudo O Que Você Precisa Saber Sobre Fibra Óptica](https://www.youtube.com/watch?v=f34u4ivZK8k) - [[BASE]] - 2026 <br>
 
 **Drop**
 
