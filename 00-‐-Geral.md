@@ -2,7 +2,7 @@
 
 Obs. Detalhes de infra do GPON, DIO, DG, CEO, CTO e ETC...
 
-00 - [série Fibras Ópticas e FTTx](https://www.youtube.com/playlist?list=PLDI2CIHUujQ5nWuGDWMdSwIs9lgZTTnDx) <br>
+00 - [Série Fibras Ópticas e FTTx](https://www.youtube.com/playlist?list=PLDI2CIHUujQ5nWuGDWMdSwIs9lgZTTnDx) <br>
 
 00 - [ElemEtos de uma rede de fibra Optca](https://www.udemy.com/course/be-telecom-do-zero-ao-avancado-em-fibra-optica/learn/lecture/33392282#overview) - [[BASE]] <br>
 01 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) - [[BASE]] <br>
